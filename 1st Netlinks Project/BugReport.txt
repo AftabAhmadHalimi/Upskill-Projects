@@ -1,0 +1,1 @@
+When in the mobile view you open the navbar and come to the desktop view the navbar is so on present 
